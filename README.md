@@ -1,9 +1,14 @@
 # Digital Duniya WA Button Sender Software
 
-- Rebranding ID: 691f04a74abba5eed62ef6d2
-- User ID: 691ef86d4abba5eed62c6cf1
-- App name: Digital Duniya WA Button Sender Software
-- Product name: Button Sender
+Digital Duniya WA Button Sender Software by Digital Duniya.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/58dc7145-16f3-4457-877e-b1b100613468.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/58dc7145-16f3-4457-877e-b1b100613468.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/691f04a74abba5eed62ef6d2/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Digital Duniya WA Button Sender Software** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/691f04a74abba5eed62ef6d2/releases/latest) and reinstall.
